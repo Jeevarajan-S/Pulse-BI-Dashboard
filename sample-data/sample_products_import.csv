@@ -1,0 +1,6 @@
+name,sku,category,price,cost,stock_quantity,reorder_level,status
+Bluetooth Party Speaker,SKU-5001,Electronics,3499,2000,45,15,active
+Stainless Steel Water Bottle,SKU-5002,Home & Kitchen,499,220,120,25,active
+Men's Casual Sneakers,SKU-5003,Fashion,1899,950,60,20,active
+Standing Desk Organizer,SKU-5004,Office Supplies,899,420,35,10,active
+Aroma Diffuser,SKU-5005,Beauty & Personal Care,1299,650,28,10,active

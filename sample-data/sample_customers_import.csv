@@ -1,0 +1,6 @@
+name,email,phone,company,city,state,country,segment,status
+Rajesh Kumar,rajesh.kumar.sample@example.com,9812345601,Skyline Trading Co,Mumbai,Maharashtra,India,Corporate,active
+Sunita Iyer,sunita.iyer.sample@example.com,9812345602,,Bengaluru,Karnataka,India,Retail,active
+Arvind Menon,arvind.menon.sample@example.com,9812345603,Northwind Systems,Chennai,Tamil Nadu,India,SMB,active
+Kavita Reddy,kavita.reddy.sample@example.com,9812345604,,Hyderabad,Telangana,India,Retail,active
+Deepak Saxena,deepak.saxena.sample@example.com,9812345605,Pinnacle Enterprises,Pune,Maharashtra,India,Enterprise,active
